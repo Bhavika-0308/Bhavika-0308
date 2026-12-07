@@ -1,16 +1,66 @@
-## Hi there 👋
+# Hi, I'm Bhavika Patil 👋
 
-<!--
-**Bhavika-0308/Bhavika-0308** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineering Student | GSSoC '26 Contributor | Open Source Enthusiast
 
-Here are some ideas to get you started:
+Passionate about software development, problem-solving, and building practical technology solutions. Currently exploring web development, AI/ML, and open-source technologies while strengthening my programming skills through hands-on projects and collaboration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 Professional Highlights
+
+- 🏆 **GSSoC 2026 Contributor** — Contributing to open-source projects.
+- 🌐 **NSoC Contributor** — Currently participating in open-source contributions.
+- 🏛️ **ACM Student Chapter — Technical Team**
+- 💻 Interested in Software Development, AI/ML, and Web Technologies.
+- 🚀 Learning through practical projects, hackathons, and collaboration.
+
+## 💻 Technical Arsenal
+
+**Programming Languages**
+- C++
+- Python
+- JavaScript
+
+**Web Development**
+- HTML
+- CSS
+- React.js
+
+**Tools & Platforms**
+- Git
+- GitHub
+- VS Code
+- Firebase
+
+**Areas of Interest**
+- Data Structures & Algorithms
+- Frontend Development
+- Software Development
+- Artificial Intelligence & Machine Learning
+- Open Source Contribution
+
+## 🏆 GitHub Trophies
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Bhavika-0308&theme=tokyonight&no-frame=true&row=1&column=6)
+
+## 📊 GitHub Analytics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bhavika-0308&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavika-0308&layout=compact&theme=tokyonight&hide_border=true)
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Bhavika-0308&theme=tokyonight&hide_border=true)
+
+## 📈 Contribution Activity
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Bhavika-0308&theme=tokyo-night&hide_border=true)
+
+## 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhavika-0308)
+
+[![LinkedIn](https://www.linkedin.com/in/bhavika-patil-674b58390?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+
+---
+
+⭐ *Learning, building, and contributing one step at
