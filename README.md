@@ -39,13 +39,13 @@ Passionate about software development, problem-solving, and building practical t
 
 ## 🏆 GitHub Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Bhavika-0308&theme=flat&no-frame=true&margin-w=10)
+![Trophies](https://github-profile-trophy-winning.vercel.app/?username=Bhavika-0308&theme=tokyonight&no-frame=true&row=1&column=6)
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bhavika-0308&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Bhavika-0308&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavika-0308&layout=compact&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Bhavika-0308&layout=compact&theme=tokyonight&hide_border=true)
 
 ## 🔥 GitHub Streak
 
@@ -53,7 +53,7 @@ Passionate about software development, problem-solving, and building practical t
 
 ## 📈 Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Bhavika-0308&theme=tokyo-night)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Bhavika-0308&theme=tokyo-night)
 
 ## 🌐 Connect With Me
 
