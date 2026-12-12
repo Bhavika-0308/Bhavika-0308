@@ -37,6 +37,20 @@ Passionate about software development, problem-solving, and building practical t
 - Artificial Intelligence & Machine Learning
 - Open Source Contribution
 
+**🚀 Featured Projects**
+
+Here are some projects and collaborative contributions I've worked on:
+
+StockWise AI – AI-powered inventory management and demand forecasting platform.
+
+InsureSight – Insurance document analysis and Policy Copilot.
+
+GhostPay AI – Collaborative AI and Web3 hackathon project.
+
+DisasterX – Disaster management and resource coordination platform.
+
+Air Quality Analysis – Python-based data cleaning and air quality analysis.
+
 ## 🏆 GitHub Trophies
 
 ![Trophies](https://github-profile-trophy-winning.vercel.app/?username=Bhavika-0308&theme=tokyonight&no-frame=true&row=1&column=6)
